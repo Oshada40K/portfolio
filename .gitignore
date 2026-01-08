@@ -1,0 +1,6 @@
+node_modules
+.env
+client/.env
+server/.env
+uploads
+project_uploads
